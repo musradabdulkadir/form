@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Handlee&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="design.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <main>
+        <section>
+            <div class="card">
+                <div class="left">
+                    <div class="content">
+                        <div class="steps">
+                            <div class="circle">1</div>
+                            <div class="step">
+                                <span>STEP 1</span><br>
+                                <b>YOUR INFO</b>
+                            </div>
+                        </div>
+                        <div class="steps">
+                            <div class="circle">2</div>
+                            <div class="step">
+                                <span>STEP 2</span><br>
+                                <b>SELECT PLAN</b>
+                            </div>
+                        </div>
+                        <div class="steps">
+                            <div class="circle">3</div>
+                            <div class="step">
+                                <span>STEP 3</span><br>
+                                <b>ADD-ONS</b>
+                            </div>
+                        </div>
+                        <div class="steps">
+                            <div class="circle">4</div>
+                            <div class="step">
+                                <span>STEP 4</span><br>
+                                <b>SUMMARY</b>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="right">
+                    <h2 class="H">Personal info</h2>
+                    <p class="P">Please provide your name, email address, and phone number.</p>
+                    <form>
+                        <label class="s" for="name">Name</label><br>
+                        <input class="inp" type="text" id="name" placeholder="e.g. Stephen King" required><br>
+
+                        <label class="s" for="email">Email Address</label><br>
+                        <input class="inp" type="email" name="email" id="email" placeholder="e.g.stephenking@gmail.com"
+                            required><br>
+
+                        <label class="s" for="tel">Phone Number</label><br>
+                        <input class="inp" type="tel" name="tel" id="tel" placeholder="e.g. 9876543210" minlength="10"
+                            required><br>
+                        <div class="btn">
+                            <button class="bttn" type="submit">Next step</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>

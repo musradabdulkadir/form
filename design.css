@@ -1,0 +1,112 @@
+body {
+    background-color: aliceblue;
+    font-family: ubuntu;
+    font-weight: 450;
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.card {
+    padding: 20px;
+    padding-left: 0px;
+    display: flex;
+    justify-content: space-around;
+    width: 850px;
+    background-color: hsl(0, 100%, 100%);
+    border-radius: 10px;
+}
+
+.left {
+    background-image: url(bg-sidebar-desktop.svg);
+    width: 274.5px;
+    border-radius: 10px;
+}
+
+.circle {
+    display: flex;
+    border: 2px solid aliceblue;
+    border-radius: 50%;
+    width: 35px;
+    height: 35px;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    font-weight: 800;
+}
+
+.content {
+    margin-top: 40px;
+}
+
+.step {
+    font-size: 15px;
+}
+
+.steps {
+    display: flex;
+    margin-top: 20px;
+    margin-left: 40px;
+    color: aliceblue;
+    font-family: ubuntu;
+}
+
+span {
+    color: rgb(146, 143, 143);
+}
+
+.right {
+    margin-left: 40px;
+    align-items: center;
+    width: 460px;
+}
+
+.H {
+    font-size: 30px;
+    color: hsl(213, 96%, 18%);
+    margin-top: 60px;
+    margin-bottom: 3px;
+}
+
+.P {
+    margin-top: 0px;
+    font-size: 16px;
+    color: hsl(231, 11%, 63%);
+}
+
+.s {
+    font-size: 16px;
+    color: hsl(213, 96%, 18%);
+    margin-top: 20px;
+}
+
+.inp {
+    margin-bottom: 20px;
+    width: 430px;
+    height: 35px;
+    border: 1px solid hsl(231, 11%, 63%);
+    border-radius: 10px;
+    font-size: 16px;
+    padding: 5px;
+    font-weight: bold;
+}
+
+.bttn {
+    background-color: hsl(213, 96%, 18%);
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 90px;
+    cursor: pointer;
+}
+
+.btn {
+    display: flex;
+    justify-content: right;
+    margin-right: 20px;
+}
